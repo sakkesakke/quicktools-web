@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+QuickTools Invoices — recorded MCP API demonstration. Synthetic data only.
+
+00:00:06.000 --> 00:00:12.000
+Authenticated connection. HTTP 200.
+
+00:00:12.000 --> 00:00:18.000
+Create the first synthetic example. HTTP 200.
+
+00:00:18.000 --> 00:00:24.000
+Create a distinct second example. HTTP 200.
+
+00:00:24.000 --> 00:00:30.000
+save_business_profile. HTTP 200.
+
+00:00:30.000 --> 00:00:36.000
+list_invoices. HTTP 200.
+
+00:00:36.000 --> 00:00:42.000
+mark_invoice_paid. HTTP 200.
+
+00:00:42.000 --> 00:00:48.000
+list_invoices. HTTP 200.
+

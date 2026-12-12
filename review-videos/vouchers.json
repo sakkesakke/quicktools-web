@@ -1,0 +1,145 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.452622+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:01.448876+00:00",
+    "request": {
+      "tool": "create_gift_voucher",
+      "arguments": {
+        "business_name": "Synthetic Cafe",
+        "value": "25 EUR",
+        "to": "Test Guest",
+        "expires": "2027-06-30"
+      }
+    },
+    "response": {
+      "voucher_id": "a3f53c642817410a826eaf69e3a91905",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=dbdfafdea9914bb18e25ffff8c0172d8",
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=a3f53c642817410a826eaf69e3a91905",
+      "code": "796D3ECC6368"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:02.137234+00:00",
+    "request": {
+      "tool": "create_gift_voucher",
+      "arguments": {
+        "business_name": "Synthetic Cafe Two",
+        "value": "25 EUR",
+        "to": "Test Guest",
+        "expires": "2027-06-30"
+      }
+    },
+    "response": {
+      "voucher_id": "f4fd629d867e4e749e24a4209ff9891f",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=fe92e768bc984693af698368ffbb808e",
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=f4fd629d867e4e749e24a4209ff9891f",
+      "code": "99F57EB23944"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_vouchers",
+    "timestamp": "2026-12-12T15:36:40.589561+00:00",
+    "request": {
+      "tool": "list_vouchers",
+      "arguments": {}
+    },
+    "response": {
+      "vouchers": [
+        {
+          "id": "a3f53c642817410a826eaf69e3a91905",
+          "to": "Test Guest",
+          "code": "796D3ECC6368",
+          "used": false,
+          "value": "25 EUR",
+          "expires": "2027-06-30",
+          "business_name": "Synthetic Cafe",
+          "status": "valid"
+        },
+        {
+          "id": "f4fd629d867e4e749e24a4209ff9891f",
+          "to": "Test Guest",
+          "code": "99F57EB23944",
+          "used": false,
+          "value": "25 EUR",
+          "expires": "2027-06-30",
+          "business_name": "Synthetic Cafe Two",
+          "status": "valid"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "redeem_voucher",
+    "timestamp": "2026-12-12T15:36:41.348653+00:00",
+    "request": {
+      "tool": "redeem_voucher",
+      "arguments": {
+        "code": "796D3ECC6368"
+      }
+    },
+    "response": {
+      "code": "796D3ECC6368",
+      "used": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "reset_staff_pin",
+    "timestamp": "2026-12-12T15:36:41.925607+00:00",
+    "request": {
+      "tool": "reset_staff_pin",
+      "arguments": {
+        "shop_id": "a3f53c642817410a826eaf69e3a91905"
+      }
+    },
+    "response": {
+      "reset": true,
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=a3f53c642817410a826eaf69e3a91905"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_vouchers",
+    "timestamp": "2026-12-12T15:36:42.346581+00:00",
+    "request": {
+      "tool": "list_vouchers",
+      "arguments": {
+        "code": "796D3ECC6368"
+      }
+    },
+    "response": {
+      "vouchers": [
+        {
+          "id": "a3f53c642817410a826eaf69e3a91905",
+          "to": "Test Guest",
+          "code": "796D3ECC6368",
+          "used": true,
+          "value": "25 EUR",
+          "expires": "2027-06-30",
+          "used_at": "2026-12-12T15:36:41.011Z",
+          "business_name": "Synthetic Cafe",
+          "status": "used"
+        }
+      ]
+    },
+    "http_status": 200
+  }
+]

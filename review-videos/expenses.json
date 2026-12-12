@@ -1,0 +1,130 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.454949+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:01.239692+00:00",
+    "request": {
+      "tool": "log_expense",
+      "arguments": {
+        "amount": 40,
+        "currency": "MAD",
+        "description": "Synthetic fuel"
+      }
+    },
+    "response": {
+      "expense_id": "588fec3176f94cdd8addc6133c5cdb94",
+      "date": "2026-12-12",
+      "currency": "MAD",
+      "category": "Other",
+      "amount": 40,
+      "description": "Synthetic fuel"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:02.393172+00:00",
+    "request": {
+      "tool": "log_expense",
+      "arguments": {
+        "amount": 40,
+        "currency": "MAD",
+        "description": "Synthetic fuel Two"
+      }
+    },
+    "response": {
+      "expense_id": "4b7fb53d36d84dc9a1cb9892a9c96280",
+      "date": "2026-12-12",
+      "currency": "MAD",
+      "category": "Other",
+      "amount": 40,
+      "description": "Synthetic fuel Two"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_expense_report",
+    "timestamp": "2026-12-12T15:38:13.254569+00:00",
+    "request": {
+      "tool": "get_expense_report",
+      "arguments": {}
+    },
+    "response": {
+      "expenses": [
+        {
+          "id": "588fec3176f94cdd8addc6133c5cdb94",
+          "date": "2026-12-12",
+          "amount": 40,
+          "category": "Other",
+          "currency": "MAD",
+          "description": "Synthetic fuel"
+        },
+        {
+          "id": "4b7fb53d36d84dc9a1cb9892a9c96280",
+          "date": "2026-12-12",
+          "amount": 40,
+          "category": "Other",
+          "currency": "MAD",
+          "description": "Synthetic fuel Two"
+        }
+      ],
+      "totals_by_currency": {
+        "MAD": 80
+      },
+      "report_link": "https://sakkesakke.github.io/quicktools-web/?report=expenses"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "delete_expense",
+    "timestamp": "2026-12-12T15:38:14.377277+00:00",
+    "request": {
+      "tool": "delete_expense",
+      "arguments": {
+        "expense_id": "588fec3176f94cdd8addc6133c5cdb94"
+      }
+    },
+    "response": {
+      "deleted": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_expense_report",
+    "timestamp": "2026-12-12T15:38:14.993391+00:00",
+    "request": {
+      "tool": "get_expense_report",
+      "arguments": {}
+    },
+    "response": {
+      "expenses": [
+        {
+          "id": "4b7fb53d36d84dc9a1cb9892a9c96280",
+          "date": "2026-12-12",
+          "amount": 40,
+          "category": "Other",
+          "currency": "MAD",
+          "description": "Synthetic fuel Two"
+        }
+      ],
+      "totals_by_currency": {
+        "MAD": 40
+      },
+      "report_link": "https://sakkesakke.github.io/quicktools-web/?report=expenses"
+    },
+    "http_status": 200
+  }
+]

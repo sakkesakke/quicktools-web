@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.452418+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:54.663781+00:00",
+    "request": {
+      "tool": "create_loyalty_card",
+      "arguments": {
+        "business_name": "Synthetic Cafe",
+        "reward": "Tea",
+        "stamps_needed": 2
+      }
+    },
+    "response": {
+      "card_id": "6b8bbc84005f43a79bcc60ec60bdf73d",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=d0414ccd2fbb441ab36eed9d811b9625",
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=6b8bbc84005f43a79bcc60ec60bdf73d"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:55.622430+00:00",
+    "request": {
+      "tool": "create_loyalty_card",
+      "arguments": {
+        "business_name": "Synthetic Cafe Two",
+        "reward": "Tea",
+        "stamps_needed": 2
+      }
+    },
+    "response": {
+      "card_id": "a15dd0c1b21f403eac8e5eb36b8c55ce",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=62beb9a928e94a9694b0637c8a68e658",
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=a15dd0c1b21f403eac8e5eb36b8c55ce"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_loyalty_stats",
+    "timestamp": "2026-12-12T15:36:34.382430+00:00",
+    "request": {
+      "tool": "get_loyalty_stats",
+      "arguments": {
+        "card_id": "6b8bbc84005f43a79bcc60ec60bdf73d"
+      }
+    },
+    "response": {
+      "customers": [],
+      "stamps_needed": 2,
+      "reward": "Tea"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "reset_staff_pin",
+    "timestamp": "2026-12-12T15:36:34.957257+00:00",
+    "request": {
+      "tool": "reset_staff_pin",
+      "arguments": {
+        "card_id": "6b8bbc84005f43a79bcc60ec60bdf73d"
+      }
+    },
+    "response": {
+      "reset": true,
+      "manage_link": "https://sakkesakke.github.io/quicktools-web/?manage=6b8bbc84005f43a79bcc60ec60bdf73d"
+    },
+    "http_status": 200
+  }
+]

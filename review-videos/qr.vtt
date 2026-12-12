@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+QuickTools QR Codes — recorded MCP API demonstration. Synthetic data only.
+
+00:00:06.000 --> 00:00:12.000
+Authenticated connection. HTTP 200.
+
+00:00:12.000 --> 00:00:18.000
+Create the first synthetic example. HTTP 200.
+
+00:00:18.000 --> 00:00:24.000
+Create a distinct second example. HTTP 200.
+
+00:00:24.000 --> 00:00:30.000
+get_qr_stats. HTTP 200.
+
+00:00:30.000 --> 00:00:36.000
+update_qr_code. HTTP 200.
+
+00:00:36.000 --> 00:00:42.000
+Scan the updated QR code. HTTP 302.
+
+00:00:42.000 --> 00:00:48.000
+get_qr_stats. HTTP 200.
+
+00:00:48.000 --> 00:00:54.000
+Download QR image: PNG. HTTP 200.
+
+00:00:54.000 --> 00:01:00.000
+Download QR image: SVG. HTTP 200.
+

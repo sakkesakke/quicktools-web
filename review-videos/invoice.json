@@ -1,0 +1,217 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.452209+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:48.168805+00:00",
+    "request": {
+      "tool": "create_invoice",
+      "arguments": {
+        "client_name": "Test Client",
+        "items": [
+          {
+            "description": "Design",
+            "quantity": 1,
+            "unit_price": 40
+          }
+        ]
+      }
+    },
+    "response": {
+      "invoice_id": "6af891ab15b546a896ac2119d30e6ad6",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c",
+      "number": "INV-0001-BA1D",
+      "total": 40,
+      "currency": "EUR"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:48.774838+00:00",
+    "request": {
+      "tool": "create_invoice",
+      "arguments": {
+        "client_name": "Test Client Two",
+        "items": [
+          {
+            "description": "Design",
+            "quantity": 1,
+            "unit_price": 40
+          }
+        ]
+      }
+    },
+    "response": {
+      "invoice_id": "f2d3acad1fd74a0ca8ff14b27ab1b42e",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=061e15a28db84c7ca5fc4911d27acd16",
+      "number": "INV-0002-3999",
+      "total": 40,
+      "currency": "EUR"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "save_business_profile",
+    "timestamp": "2026-12-12T15:36:27.248077+00:00",
+    "request": {
+      "tool": "save_business_profile",
+      "arguments": {
+        "business_name": "Synthetic Video Studio",
+        "currency": "EUR"
+      }
+    },
+    "response": {
+      "saved": true,
+      "business_name": "Synthetic Video Studio"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_invoices",
+    "timestamp": "2026-12-12T15:36:27.714123+00:00",
+    "request": {
+      "tool": "list_invoices",
+      "arguments": {}
+    },
+    "response": {
+      "invoices": [
+        {
+          "id": "6af891ab15b546a896ac2119d30e6ad6",
+          "due": "2026-12-26",
+          "items": [
+            {
+              "quantity": 1,
+              "unit_price": 40,
+              "description": "Design"
+            }
+          ],
+          "total": 40,
+          "issued": "2026-12-12",
+          "number": "INV-0001-BA1D",
+          "status": "unpaid",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 40,
+          "client_name": "Test Client",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c"
+        },
+        {
+          "id": "f2d3acad1fd74a0ca8ff14b27ab1b42e",
+          "due": "2026-12-26",
+          "items": [
+            {
+              "quantity": 1,
+              "unit_price": 40,
+              "description": "Design"
+            }
+          ],
+          "total": 40,
+          "issued": "2026-12-12",
+          "number": "INV-0002-3999",
+          "status": "unpaid",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 40,
+          "client_name": "Test Client Two",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=061e15a28db84c7ca5fc4911d27acd16"
+        },
+        {
+          "id": "c87b032c07bf43f296039231f329518d",
+          "due": "2026-12-26",
+          "items": [
+            {
+              "quantity": 3,
+              "unit_price": 0.1,
+              "description": "Design"
+            }
+          ],
+          "total": 0.3,
+          "issued": "2026-12-12",
+          "number": "INV-0003-611F",
+          "status": "unpaid",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 0.3,
+          "client_name": "Test Client",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=85ff19340b8e486382858b68960cc21b"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "mark_invoice_paid",
+    "timestamp": "2026-12-12T15:36:28.335246+00:00",
+    "request": {
+      "tool": "mark_invoice_paid",
+      "arguments": {
+        "invoice": "6af891ab15b546a896ac2119d30e6ad6"
+      }
+    },
+    "response": {
+      "id": "6af891ab15b546a896ac2119d30e6ad6",
+      "status": "paid"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_invoices",
+    "timestamp": "2026-12-12T15:36:28.834389+00:00",
+    "request": {
+      "tool": "list_invoices",
+      "arguments": {
+        "status": "paid"
+      }
+    },
+    "response": {
+      "invoices": [
+        {
+          "id": "6af891ab15b546a896ac2119d30e6ad6",
+          "due": "2026-12-26",
+          "items": [
+            {
+              "quantity": 1,
+              "unit_price": 40,
+              "description": "Design"
+            }
+          ],
+          "total": 40,
+          "issued": "2026-12-12",
+          "number": "INV-0001-BA1D",
+          "status": "paid",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 40,
+          "client_name": "Test Client",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c"
+        }
+      ]
+    },
+    "http_status": 200
+  }
+]

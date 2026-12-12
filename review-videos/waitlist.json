@@ -1,0 +1,103 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.454755+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:54.135333+00:00",
+    "request": {
+      "tool": "create_waitlist",
+      "arguments": {
+        "title": "Synthetic launch"
+      }
+    },
+    "response": {
+      "waitlist_id": "32aadda756b742dfb4fa217c4d6af7d9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=33469fa27e6a406caa6cf051830186e4"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:55.158844+00:00",
+    "request": {
+      "tool": "create_waitlist",
+      "arguments": {
+        "title": "Synthetic launch Two"
+      }
+    },
+    "response": {
+      "waitlist_id": "c61cc470ec194f29b15d6025206a7167",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=96070d8719634007beb79c4ea4356011"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:38:02.590984+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "email": "guest@example.com"
+      }
+    },
+    "response": {
+      "saved": true,
+      "referral_code": "06a9840825e2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_waitlist",
+    "timestamp": "2026-12-12T15:38:08.444816+00:00",
+    "request": {
+      "tool": "get_waitlist",
+      "arguments": {
+        "waitlist_id": "32aadda756b742dfb4fa217c4d6af7d9"
+      }
+    },
+    "response": {
+      "signups": [
+        {
+          "id": "6ea91b23a80f488d8e55f88c12b31c2d",
+          "ref": "",
+          "name": "Demo Guest",
+          "email": "guest@example.com",
+          "created": "2026-12-12T15:38:02.428Z",
+          "referral_code": "06a9840825e2"
+        }
+      ],
+      "count": 1,
+      "closed": false
+    },
+    "http_status": 200
+  },
+  {
+    "title": "close_waitlist",
+    "timestamp": "2026-12-12T15:38:09.015301+00:00",
+    "request": {
+      "tool": "close_waitlist",
+      "arguments": {
+        "waitlist_id": "32aadda756b742dfb4fa217c4d6af7d9"
+      }
+    },
+    "response": {
+      "closed": true,
+      "id": "32aadda756b742dfb4fa217c4d6af7d9"
+    },
+    "http_status": 200
+  }
+]

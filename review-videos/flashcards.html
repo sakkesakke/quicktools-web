@@ -1,0 +1,131 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Flashcards | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Flashcards</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="flashcards.mp4" type="video/mp4"><track kind="captions" src="flashcards.vtt" srclang="en" label="English"></video><p>60 seconds · 4 MCP tool methods exercised · <a href="flashcards.mp4" download>Download MP4</a> · <a href="flashcards.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.455430+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:16.755324+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_flashcard_deck&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic words&quot;,
+      &quot;cards&quot;: [
+        {
+          &quot;front&quot;: &quot;Hi&quot;,
+          &quot;back&quot;: &quot;Hallo&quot;
+        }
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=da52ce922f7d44688758e85d55af0131&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:17.947888+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_flashcard_deck&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic words Two&quot;,
+      &quot;cards&quot;: [
+        {
+          &quot;front&quot;: &quot;Hi&quot;,
+          &quot;back&quot;: &quot;Hallo&quot;
+        }
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;deck_id&quot;: &quot;53e969f09815449cb5d56efee986fe3d&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=f0e45af49fd84f11a9cf21389715d889&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>get_due_flashcards · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_due_flashcards&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:33.362144+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_due_flashcards&quot;,
+    &quot;arguments&quot;: {
+      &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;cards&quot;: [
+      {
+        &quot;id&quot;: &quot;114aca8309134459ade1c03aa475f7fa&quot;,
+        &quot;back&quot;: &quot;Hallo&quot;,
+        &quot;front&quot;: &quot;Hi&quot;
+      }
+    ],
+    &quot;due_count&quot;: 1
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>add_flashcards · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;add_flashcards&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:33.999503+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;add_flashcards&quot;,
+    &quot;arguments&quot;: {
+      &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;,
+      &quot;cards&quot;: [
+        {
+          &quot;front&quot;: &quot;Bye&quot;,
+          &quot;back&quot;: &quot;Tot ziens&quot;
+        }
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;count&quot;: 2,
+    &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=da52ce922f7d44688758e85d55af0131&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>record_flashcard_review · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;record_flashcard_review&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:34.676024+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;record_flashcard_review&quot;,
+    &quot;arguments&quot;: {
+      &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;,
+      &quot;card_id&quot;: &quot;114aca8309134459ade1c03aa475f7fa&quot;,
+      &quot;correct&quot;: true
+    }
+  },
+  &quot;response&quot;: {
+    &quot;saved&quot;: true,
+    &quot;due&quot;: &quot;2026-12-14&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>get_due_flashcards · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_due_flashcards&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:35.127094+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_due_flashcards&quot;,
+    &quot;arguments&quot;: {
+      &quot;deck_id&quot;: &quot;579262f1d5064ea8b6722ff5fa2c65a9&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;cards&quot;: [
+      {
+        &quot;id&quot;: &quot;49f75c24816c4d859d59f0cf336bdeb7&quot;,
+        &quot;back&quot;: &quot;Tot ziens&quot;,
+        &quot;front&quot;: &quot;Bye&quot;
+      }
+    ],
+    &quot;due_count&quot;: 1
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

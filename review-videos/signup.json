@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.455148+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:08.958543+00:00",
+    "request": {
+      "tool": "create_signup_sheet",
+      "arguments": {
+        "title": "Synthetic meal",
+        "slots": [
+          {
+            "label": "Cake",
+            "capacity": 1
+          }
+        ]
+      }
+    },
+    "response": {
+      "sheet_id": "f559c586e2e14b1ebb8309a7b0ceb279",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=feb6eac634cd462f95f123661fc82255"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:09.907418+00:00",
+    "request": {
+      "tool": "create_signup_sheet",
+      "arguments": {
+        "title": "Synthetic meal Two",
+        "slots": [
+          {
+            "label": "Cake",
+            "capacity": 1
+          }
+        ]
+      }
+    },
+    "response": {
+      "sheet_id": "380c8e15547b44be9e506ccbc3e36329",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=cbdfea78add84df68f8c61c3128d16cc"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:38:20.764624+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "slot": "Cake"
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_signup_responses",
+    "timestamp": "2026-12-12T15:38:25.891196+00:00",
+    "request": {
+      "tool": "get_signup_responses",
+      "arguments": {
+        "sheet_id": "f559c586e2e14b1ebb8309a7b0ceb279"
+      }
+    },
+    "response": {
+      "responses": [
+        {
+          "id": "fe7ca6df01eb40c7a3e6ac42edf635b6",
+          "name": "Demo Guest",
+          "slot": "Cake",
+          "created": "2026-12-12T15:38:20.415Z"
+        }
+      ],
+      "count": 1
+    },
+    "http_status": 200
+  },
+  {
+    "title": "close_signup_sheet",
+    "timestamp": "2026-12-12T15:38:26.872737+00:00",
+    "request": {
+      "tool": "close_signup_sheet",
+      "arguments": {
+        "sheet_id": "f559c586e2e14b1ebb8309a7b0ceb279"
+      }
+    },
+    "response": {
+      "closed": true,
+      "id": "f559c586e2e14b1ebb8309a7b0ceb279"
+    },
+    "http_status": 200
+  }
+]

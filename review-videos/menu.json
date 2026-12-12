@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.451231+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:33.706788+00:00",
+    "request": {
+      "tool": "create_menu",
+      "arguments": {
+        "restaurant_name": "Synthetic Cafe",
+        "sections": [
+          {
+            "name": "Drinks",
+            "items": [
+              {
+                "name": "Tea",
+                "price": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "response": {
+      "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=c11ffcb8eea04d168e1f849149d67ab1"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:34.632625+00:00",
+    "request": {
+      "tool": "create_menu",
+      "arguments": {
+        "restaurant_name": "Synthetic Cafe Two",
+        "sections": [
+          {
+            "name": "Drinks",
+            "items": [
+              {
+                "name": "Tea",
+                "price": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "response": {
+      "menu_id": "5f827a40fd4e41d7972b22d856e3f772",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=288ab69c5e574816adb57a504776801f"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_menu",
+    "timestamp": "2026-12-12T15:36:12.010170+00:00",
+    "request": {
+      "tool": "get_menu",
+      "arguments": {
+        "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9"
+      }
+    },
+    "response": {
+      "currency": "EUR",
+      "sections": [
+        {
+          "name": "Drinks",
+          "items": [
+            {
+              "name": "Tea",
+              "price": 2
+            }
+          ]
+        }
+      ],
+      "restaurant_name": "Synthetic Cafe",
+      "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=c11ffcb8eea04d168e1f849149d67ab1"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_menu",
+    "timestamp": "2026-12-12T15:36:13.028174+00:00",
+    "request": {
+      "tool": "update_menu",
+      "arguments": {
+        "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9",
+        "note": "Synthetic updated menu"
+      }
+    },
+    "response": {
+      "updated": true,
+      "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=c11ffcb8eea04d168e1f849149d67ab1"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_menu",
+    "timestamp": "2026-12-12T15:36:13.681945+00:00",
+    "request": {
+      "tool": "get_menu",
+      "arguments": {
+        "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9"
+      }
+    },
+    "response": {
+      "note": "Synthetic updated menu",
+      "currency": "EUR",
+      "sections": [
+        {
+          "name": "Drinks",
+          "items": [
+            {
+              "name": "Tea",
+              "price": 2
+            }
+          ]
+        }
+      ],
+      "restaurant_name": "Synthetic Cafe",
+      "menu_id": "c94354a8837940af9bbe45b3a6d4a5f9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=c11ffcb8eea04d168e1f849149d67ab1"
+    },
+    "http_status": 200
+  }
+]

@@ -1,0 +1,121 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Testimonials | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Testimonials</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="reviews.mp4" type="video/mp4"><track kind="captions" src="reviews.vtt" srclang="en" label="English"></video><p>60 seconds · 3 MCP tool methods exercised · <a href="reviews.mp4" download>Download MP4</a> · <a href="reviews.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.455652+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:24.348106+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_testimonial_page&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_name&quot;: &quot;Synthetic Cafe&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;wall_id&quot;: &quot;1e3204b3544441b79887a652e5d79f87&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=ff1b223539a140de83bf7c5c122de1b2&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:25.407020+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_testimonial_page&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_name&quot;: &quot;Synthetic Cafe Two&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;wall_id&quot;: &quot;86406b07cfa94a79984b3c1e34a46521&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=a448ef8a9df8405eb979e3083408ec9b&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Public example response · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Public example response&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:41.102375+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/page/[public example]&quot;,
+    &quot;data&quot;: {
+      &quot;name&quot;: &quot;Demo Guest&quot;,
+      &quot;text&quot;: &quot;Synthetic review for testing consent and approval.&quot;,
+      &quot;rating&quot;: 5,
+      &quot;consent&quot;: true
+    }
+  },
+  &quot;response&quot;: {
+    &quot;saved&quot;: true
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>list_testimonials · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;list_testimonials&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:46.906719+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;list_testimonials&quot;,
+    &quot;arguments&quot;: {
+      &quot;wall_id&quot;: &quot;1e3204b3544441b79887a652e5d79f87&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;reviews&quot;: [
+      {
+        &quot;id&quot;: &quot;5c1d592bb665497aae8f74e6aa4621f7&quot;,
+        &quot;name&quot;: &quot;Demo Guest&quot;,
+        &quot;text&quot;: &quot;Synthetic review for testing consent and approval.&quot;,
+        &quot;rating&quot;: 5,
+        &quot;status&quot;: &quot;new&quot;,
+        &quot;consent&quot;: true,
+        &quot;created&quot;: &quot;2026-12-12T15:38:40.953Z&quot;
+      }
+    ]
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>approve_testimonials · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;approve_testimonials&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:47.487238+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;approve_testimonials&quot;,
+    &quot;arguments&quot;: {
+      &quot;wall_id&quot;: &quot;1e3204b3544441b79887a652e5d79f87&quot;,
+      &quot;all_new&quot;: true
+    }
+  },
+  &quot;response&quot;: {
+    &quot;changed&quot;: 1,
+    &quot;wall_id&quot;: &quot;1e3204b3544441b79887a652e5d79f87&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=ff1b223539a140de83bf7c5c122de1b2&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>list_testimonials · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;list_testimonials&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:47.940505+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;list_testimonials&quot;,
+    &quot;arguments&quot;: {
+      &quot;wall_id&quot;: &quot;1e3204b3544441b79887a652e5d79f87&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;reviews&quot;: [
+      {
+        &quot;id&quot;: &quot;5c1d592bb665497aae8f74e6aa4621f7&quot;,
+        &quot;name&quot;: &quot;Demo Guest&quot;,
+        &quot;text&quot;: &quot;Synthetic review for testing consent and approval.&quot;,
+        &quot;rating&quot;: 5,
+        &quot;status&quot;: &quot;approved&quot;,
+        &quot;consent&quot;: true,
+        &quot;created&quot;: &quot;2026-12-12T15:38:40.953Z&quot;
+      }
+    ]
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

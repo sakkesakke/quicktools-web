@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Loyalty Card | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Loyalty Card</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="loyalty.mp4" type="video/mp4"><track kind="captions" src="loyalty.vtt" srclang="en" label="English"></video><p>48 seconds · 3 MCP tool methods exercised · <a href="loyalty.mp4" download>Download MP4</a> · <a href="loyalty.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.452418+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:54.663781+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_loyalty_card&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_name&quot;: &quot;Synthetic Cafe&quot;,
+      &quot;reward&quot;: &quot;Tea&quot;,
+      &quot;stamps_needed&quot;: 2
+    }
+  },
+  &quot;response&quot;: {
+    &quot;card_id&quot;: &quot;6b8bbc84005f43a79bcc60ec60bdf73d&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=d0414ccd2fbb441ab36eed9d811b9625&quot;,
+    &quot;manage_link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?manage=6b8bbc84005f43a79bcc60ec60bdf73d&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:55.622430+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_loyalty_card&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_name&quot;: &quot;Synthetic Cafe Two&quot;,
+      &quot;reward&quot;: &quot;Tea&quot;,
+      &quot;stamps_needed&quot;: 2
+    }
+  },
+  &quot;response&quot;: {
+    &quot;card_id&quot;: &quot;a15dd0c1b21f403eac8e5eb36b8c55ce&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=62beb9a928e94a9694b0637c8a68e658&quot;,
+    &quot;manage_link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?manage=a15dd0c1b21f403eac8e5eb36b8c55ce&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>get_loyalty_stats · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_loyalty_stats&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:34.382430+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_loyalty_stats&quot;,
+    &quot;arguments&quot;: {
+      &quot;card_id&quot;: &quot;6b8bbc84005f43a79bcc60ec60bdf73d&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;customers&quot;: [],
+    &quot;stamps_needed&quot;: 2,
+    &quot;reward&quot;: &quot;Tea&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>reset_staff_pin · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;reset_staff_pin&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:34.957257+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;reset_staff_pin&quot;,
+    &quot;arguments&quot;: {
+      &quot;card_id&quot;: &quot;6b8bbc84005f43a79bcc60ec60bdf73d&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;reset&quot;: true,
+    &quot;manage_link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?manage=6b8bbc84005f43a79bcc60ec60bdf73d&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

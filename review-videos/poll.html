@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Date Poll | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Date Poll</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="poll.mp4" type="video/mp4"><track kind="captions" src="poll.vtt" srclang="en" label="English"></video><p>54 seconds · 3 MCP tool methods exercised · <a href="poll.mp4" download>Download MP4</a> · <a href="poll.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.456366+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:38.741579+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_date_poll&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic dinner&quot;,
+      &quot;options&quot;: [
+        &quot;Monday&quot;,
+        &quot;Tuesday&quot;
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;poll_id&quot;: &quot;1af859be9c1142538885aa6ef27b62e5&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=62b51b80f6a848f6a0799e51ab8491b2&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:39.745448+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_date_poll&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic dinner Two&quot;,
+      &quot;options&quot;: [
+        &quot;Monday&quot;,
+        &quot;Tuesday&quot;
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;poll_id&quot;: &quot;1c2785849fb74954b5f178aab7c52d77&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=17c34da097c44bb294a49dffd32a55c4&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Public example response · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Public example response&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:13.401324+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/page/[public example]&quot;,
+    &quot;data&quot;: {
+      &quot;name&quot;: &quot;Demo Guest&quot;,
+      &quot;votes&quot;: {
+        &quot;Monday&quot;: &quot;yes&quot;,
+        &quot;Tuesday&quot;: &quot;maybe&quot;
+      }
+    }
+  },
+  &quot;response&quot;: {
+    &quot;saved&quot;: true
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>get_poll_results · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_poll_results&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:20.630171+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_poll_results&quot;,
+    &quot;arguments&quot;: {
+      &quot;poll_id&quot;: &quot;1af859be9c1142538885aa6ef27b62e5&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;votes&quot;: {
+      &quot;Monday&quot;: {
+        &quot;yes&quot;: 1,
+        &quot;maybe&quot;: 0,
+        &quot;no&quot;: 0
+      },
+      &quot;Tuesday&quot;: {
+        &quot;yes&quot;: 0,
+        &quot;maybe&quot;: 1,
+        &quot;no&quot;: 0
+      }
+    },
+    &quot;best_option&quot;: &quot;Monday&quot;,
+    &quot;responses&quot;: [
+      {
+        &quot;id&quot;: &quot;049c9b43b141437c802d3e88bfd1b7e5&quot;,
+        &quot;name&quot;: &quot;Demo Guest&quot;,
+        &quot;votes&quot;: {
+          &quot;Monday&quot;: &quot;yes&quot;,
+          &quot;Tuesday&quot;: &quot;maybe&quot;
+        },
+        &quot;created&quot;: &quot;2026-12-12T15:39:13.257Z&quot;
+      }
+    ],
+    &quot;closed&quot;: false
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>close_date_poll · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;close_date_poll&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:21.259120+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;close_date_poll&quot;,
+    &quot;arguments&quot;: {
+      &quot;poll_id&quot;: &quot;1af859be9c1142538885aa6ef27b62e5&quot;,
+      &quot;chosen_option&quot;: &quot;Monday&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;closed&quot;: true,
+    &quot;id&quot;: &quot;1af859be9c1142538885aa6ef27b62e5&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

@@ -1,0 +1,139 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.455430+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:16.755324+00:00",
+    "request": {
+      "tool": "create_flashcard_deck",
+      "arguments": {
+        "title": "Synthetic words",
+        "cards": [
+          {
+            "front": "Hi",
+            "back": "Hallo"
+          }
+        ]
+      }
+    },
+    "response": {
+      "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=da52ce922f7d44688758e85d55af0131"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:17.947888+00:00",
+    "request": {
+      "tool": "create_flashcard_deck",
+      "arguments": {
+        "title": "Synthetic words Two",
+        "cards": [
+          {
+            "front": "Hi",
+            "back": "Hallo"
+          }
+        ]
+      }
+    },
+    "response": {
+      "deck_id": "53e969f09815449cb5d56efee986fe3d",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=f0e45af49fd84f11a9cf21389715d889"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_due_flashcards",
+    "timestamp": "2026-12-12T15:38:33.362144+00:00",
+    "request": {
+      "tool": "get_due_flashcards",
+      "arguments": {
+        "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9"
+      }
+    },
+    "response": {
+      "cards": [
+        {
+          "id": "114aca8309134459ade1c03aa475f7fa",
+          "back": "Hallo",
+          "front": "Hi"
+        }
+      ],
+      "due_count": 1
+    },
+    "http_status": 200
+  },
+  {
+    "title": "add_flashcards",
+    "timestamp": "2026-12-12T15:38:33.999503+00:00",
+    "request": {
+      "tool": "add_flashcards",
+      "arguments": {
+        "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9",
+        "cards": [
+          {
+            "front": "Bye",
+            "back": "Tot ziens"
+          }
+        ]
+      }
+    },
+    "response": {
+      "count": 2,
+      "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=da52ce922f7d44688758e85d55af0131"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "record_flashcard_review",
+    "timestamp": "2026-12-12T15:38:34.676024+00:00",
+    "request": {
+      "tool": "record_flashcard_review",
+      "arguments": {
+        "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9",
+        "card_id": "114aca8309134459ade1c03aa475f7fa",
+        "correct": true
+      }
+    },
+    "response": {
+      "saved": true,
+      "due": "2026-12-14"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_due_flashcards",
+    "timestamp": "2026-12-12T15:38:35.127094+00:00",
+    "request": {
+      "tool": "get_due_flashcards",
+      "arguments": {
+        "deck_id": "579262f1d5064ea8b6722ff5fa2c65a9"
+      }
+    },
+    "response": {
+      "cards": [
+        {
+          "id": "49f75c24816c4d859d59f0cf336bdeb7",
+          "back": "Tot ziens",
+          "front": "Bye"
+        }
+      ],
+      "due_count": 1
+    },
+    "http_status": 200
+  }
+]

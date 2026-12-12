@@ -1,0 +1,109 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.453282+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:25.885915+00:00",
+    "request": {
+      "tool": "create_signature_request",
+      "arguments": {
+        "title": "Synthetic document",
+        "document_text": "This is a synthetic test document, not a real agreement.",
+        "from_name": "Synthetic Studio"
+      }
+    },
+    "response": {
+      "document_id": "321e34cd19724a03b33564e2ee7dc89b",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=357a36b015594cc78b1479b2df9fe57d"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:26.660282+00:00",
+    "request": {
+      "tool": "create_signature_request",
+      "arguments": {
+        "title": "Synthetic document Two",
+        "document_text": "This is a synthetic test document, not a real agreement.",
+        "from_name": "Synthetic Studio"
+      }
+    },
+    "response": {
+      "document_id": "03447ff191bd4c738ca55337a10074ae",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=e0ee5a23623c41b38ae456d610982aef"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_signature_status",
+    "timestamp": "2026-12-12T15:37:14.995599+00:00",
+    "request": {
+      "tool": "get_signature_status",
+      "arguments": {
+        "document_id": "321e34cd19724a03b33564e2ee7dc89b"
+      }
+    },
+    "response": {
+      "signed": false,
+      "signatures": [],
+      "document_id": "321e34cd19724a03b33564e2ee7dc89b",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=357a36b015594cc78b1479b2df9fe57d"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:37:21.534845+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Synthetic Reviewer",
+        "agree": true
+      }
+    },
+    "response": {
+      "saved": true,
+      "document_hash": "d7cb1a0405f18c0908b9bb2e38c61ef60c4c93cf8dc1d76fb3cfcab7a2bfc443"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_signature_status",
+    "timestamp": "2026-12-12T15:37:26.229538+00:00",
+    "request": {
+      "tool": "get_signature_status",
+      "arguments": {
+        "document_id": "321e34cd19724a03b33564e2ee7dc89b"
+      }
+    },
+    "response": {
+      "signed": true,
+      "signatures": [
+        {
+          "id": "999d972519a54019805f6fb694d72891",
+          "name": "Synthetic Reviewer",
+          "created": "2026-12-12T15:37:21.373Z",
+          "document_hash": "d7cb1a0405f18c0908b9bb2e38c61ef60c4c93cf8dc1d76fb3cfcab7a2bfc443",
+          "acknowledgement": true
+        }
+      ],
+      "document_id": "321e34cd19724a03b33564e2ee7dc89b",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=357a36b015594cc78b1479b2df9fe57d"
+    },
+    "http_status": 200
+  }
+]

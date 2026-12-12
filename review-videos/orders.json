@@ -1,0 +1,178 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.452801+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:08.171509+00:00",
+    "request": {
+      "tool": "create_order_page",
+      "arguments": {
+        "shop_name": "Synthetic Cafe",
+        "products": [
+          {
+            "name": "Tea",
+            "price": 2
+          }
+        ]
+      }
+    },
+    "response": {
+      "shop_id": "a3f503b3603a4884b2ac7a8445be7495",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=3938c6499b3a41989d21d2fa1973b213"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:08.994492+00:00",
+    "request": {
+      "tool": "create_order_page",
+      "arguments": {
+        "shop_name": "Synthetic Cafe Two",
+        "products": [
+          {
+            "name": "Tea",
+            "price": 2
+          }
+        ]
+      }
+    },
+    "response": {
+      "shop_id": "ef4ad592b3cd4b878c6f1f4010234998",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=e50224b435844e07a02b5d53e459fca7"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:36:50.337336+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "phone": "0000000000",
+        "items": [
+          {
+            "name": "Tea",
+            "quantity": 2
+          }
+        ]
+      }
+    },
+    "response": {
+      "saved": true,
+      "number": 1
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_orders",
+    "timestamp": "2026-12-12T15:36:56.123212+00:00",
+    "request": {
+      "tool": "list_orders",
+      "arguments": {
+        "shop_id": "a3f503b3603a4884b2ac7a8445be7495"
+      }
+    },
+    "response": {
+      "orders": [
+        {
+          "id": "d572bce37dcb43d7a2c2c0f50603a1c4",
+          "done": false,
+          "name": "Demo Guest",
+          "items": [
+            {
+              "name": "Tea",
+              "price": 2,
+              "quantity": 2
+            }
+          ],
+          "phone": "0000000000",
+          "total": 4,
+          "number": 1,
+          "created": "2026-12-12T15:36:50.195Z",
+          "currency": "EUR"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_order_page",
+    "timestamp": "2026-12-12T15:36:56.751107+00:00",
+    "request": {
+      "tool": "update_order_page",
+      "arguments": {
+        "shop_id": "a3f503b3603a4884b2ac7a8445be7495",
+        "note": "Synthetic updated shop"
+      }
+    },
+    "response": {
+      "updated": true,
+      "shop_id": "a3f503b3603a4884b2ac7a8445be7495",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=3938c6499b3a41989d21d2fa1973b213"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "mark_order_done",
+    "timestamp": "2026-12-12T15:36:57.849701+00:00",
+    "request": {
+      "tool": "mark_order_done",
+      "arguments": {
+        "shop_id": "a3f503b3603a4884b2ac7a8445be7495",
+        "number": 1
+      }
+    },
+    "response": {
+      "done": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_orders",
+    "timestamp": "2026-12-12T15:36:58.288966+00:00",
+    "request": {
+      "tool": "list_orders",
+      "arguments": {
+        "shop_id": "a3f503b3603a4884b2ac7a8445be7495",
+        "status": "done"
+      }
+    },
+    "response": {
+      "orders": [
+        {
+          "id": "d572bce37dcb43d7a2c2c0f50603a1c4",
+          "done": true,
+          "name": "Demo Guest",
+          "items": [
+            {
+              "name": "Tea",
+              "price": 2,
+              "quantity": 2
+            }
+          ],
+          "phone": "0000000000",
+          "total": 4,
+          "number": 1,
+          "created": "2026-12-12T15:36:50.195Z",
+          "currency": "EUR"
+        }
+      ]
+    },
+    "http_status": 200
+  }
+]

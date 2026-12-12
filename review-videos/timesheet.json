@@ -1,0 +1,138 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.454536+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:46.689317+00:00",
+    "request": {
+      "tool": "log_time",
+      "arguments": {
+        "client": "Test Client",
+        "hours": 3,
+        "hourly_rate": 40,
+        "currency": "EUR"
+      }
+    },
+    "response": {
+      "entry_id": "ad2177e7f85245949a4d33609a4c707a",
+      "date": "2026-12-12",
+      "currency": "EUR",
+      "client": "Test Client",
+      "hours": 3,
+      "hourly_rate": 40
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:47.566750+00:00",
+    "request": {
+      "tool": "log_time",
+      "arguments": {
+        "client": "Test Client",
+        "hours": 3,
+        "hourly_rate": 40,
+        "currency": "EUR"
+      }
+    },
+    "response": {
+      "entry_id": "446323c6d9474f87933ccb8d7f86c463",
+      "date": "2026-12-12",
+      "currency": "EUR",
+      "client": "Test Client",
+      "hours": 3,
+      "hourly_rate": 40
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_time_report",
+    "timestamp": "2026-12-12T15:37:54.078063+00:00",
+    "request": {
+      "tool": "get_time_report",
+      "arguments": {
+        "client": "Test Client"
+      }
+    },
+    "response": {
+      "entries": [
+        {
+          "id": "ad2177e7f85245949a4d33609a4c707a",
+          "date": "2026-12-12",
+          "hours": 3,
+          "client": "Test Client",
+          "currency": "EUR",
+          "hourly_rate": 40
+        },
+        {
+          "id": "446323c6d9474f87933ccb8d7f86c463",
+          "date": "2026-12-12",
+          "hours": 3,
+          "client": "Test Client",
+          "currency": "EUR",
+          "hourly_rate": 40
+        }
+      ],
+      "totals_by_currency": {
+        "EUR": 240
+      },
+      "total_hours": 6,
+      "report_link": "https://sakkesakke.github.io/quicktools-web/?report=timesheet"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "delete_time_entry",
+    "timestamp": "2026-12-12T15:37:54.681474+00:00",
+    "request": {
+      "tool": "delete_time_entry",
+      "arguments": {
+        "entry_id": "ad2177e7f85245949a4d33609a4c707a"
+      }
+    },
+    "response": {
+      "deleted": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_time_report",
+    "timestamp": "2026-12-12T15:37:55.169240+00:00",
+    "request": {
+      "tool": "get_time_report",
+      "arguments": {
+        "client": "Test Client"
+      }
+    },
+    "response": {
+      "entries": [
+        {
+          "id": "446323c6d9474f87933ccb8d7f86c463",
+          "date": "2026-12-12",
+          "hours": 3,
+          "client": "Test Client",
+          "currency": "EUR",
+          "hourly_rate": 40
+        }
+      ],
+      "totals_by_currency": {
+        "EUR": 120
+      },
+      "total_hours": 3,
+      "report_link": "https://sakkesakke.github.io/quicktools-web/?report=timesheet"
+    },
+    "http_status": 200
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.453762+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:31.353449+00:00",
+    "request": {
+      "tool": "create_rota",
+      "arguments": {
+        "business_name": "Synthetic Cafe",
+        "period": "Week 1",
+        "shifts": [
+          {
+            "person": "Test Staff",
+            "day": "Monday",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ]
+      }
+    },
+    "response": {
+      "rota_id": "8ced7eca93af4f069da166448b44a27b",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=d47b19f8eea640c1baaa7796f25db4f2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:32.355271+00:00",
+    "request": {
+      "tool": "create_rota",
+      "arguments": {
+        "business_name": "Synthetic Cafe Two",
+        "period": "Week 1",
+        "shifts": [
+          {
+            "person": "Test Staff",
+            "day": "Monday",
+            "start": "09:00",
+            "end": "17:00"
+          }
+        ]
+      }
+    },
+    "response": {
+      "rota_id": "3ebb94fad83b40da98d311de86fd3b90",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=61d135e9cb024240a2b0fef7960a31be"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:37:27.032812+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Test Staff",
+        "request": "Synthetic Monday swap request"
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_rota",
+    "timestamp": "2026-12-12T15:37:31.929558+00:00",
+    "request": {
+      "tool": "get_rota",
+      "arguments": {
+        "rota_id": "8ced7eca93af4f069da166448b44a27b"
+      }
+    },
+    "response": {
+      "shifts": [
+        {
+          "id": "963088b028464d769ccf1d0a3c038a9a",
+          "day": "Monday",
+          "end": "17:00",
+          "start": "09:00",
+          "person": "Test Staff"
+        }
+      ],
+      "hours": {
+        "Test Staff": 8
+      },
+      "requests": [
+        {
+          "id": "fdbc4ebed8e349788d34662364b57511",
+          "name": "Test Staff",
+          "created": "2026-12-12T15:37:26.865Z",
+          "handled": false,
+          "request": "Synthetic Monday swap request"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_rota",
+    "timestamp": "2026-12-12T15:37:32.562787+00:00",
+    "request": {
+      "tool": "update_rota",
+      "arguments": {
+        "rota_id": "8ced7eca93af4f069da166448b44a27b",
+        "clear_requests": true
+      }
+    },
+    "response": {
+      "updated": true,
+      "rota_id": "8ced7eca93af4f069da166448b44a27b",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=d47b19f8eea640c1baaa7796f25db4f2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_rota",
+    "timestamp": "2026-12-12T15:37:33.010444+00:00",
+    "request": {
+      "tool": "get_rota",
+      "arguments": {
+        "rota_id": "8ced7eca93af4f069da166448b44a27b"
+      }
+    },
+    "response": {
+      "shifts": [
+        {
+          "id": "963088b028464d769ccf1d0a3c038a9a",
+          "day": "Monday",
+          "end": "17:00",
+          "start": "09:00",
+          "person": "Test Staff"
+        }
+      ],
+      "hours": {
+        "Test Staff": 8
+      },
+      "requests": []
+    },
+    "http_status": 200
+  }
+]

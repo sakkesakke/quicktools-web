@@ -1,0 +1,159 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.451827+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "save_business_profile",
+    "timestamp": "2026-12-12T15:33:11.596427+00:00",
+    "request": {
+      "tool": "save_business_profile",
+      "arguments": {
+        "business_name": "Synthetic Video Studio",
+        "currency": "EUR"
+      }
+    },
+    "response": {
+      "saved": true,
+      "business_name": "Synthetic Video Studio"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:41.525944+00:00",
+    "request": {
+      "tool": "create_quote",
+      "arguments": {
+        "client_name": "Test Client",
+        "items": [
+          {
+            "description": "Design",
+            "quantity": 3,
+            "unit_price": 0.1
+          }
+        ]
+      }
+    },
+    "response": {
+      "quote_id": "ec3bf68cd0214fee9d799792ca7c4c88",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=b2667e00c43740ed83127629a20d7ae4",
+      "number": "Q-0001-44CA",
+      "total": 0.3,
+      "currency": "EUR"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:42.377621+00:00",
+    "request": {
+      "tool": "create_quote",
+      "arguments": {
+        "client_name": "Test Client Two",
+        "items": [
+          {
+            "description": "Design",
+            "quantity": 3,
+            "unit_price": 0.1
+          }
+        ]
+      }
+    },
+    "response": {
+      "quote_id": "84a43621a3a0489e8447061c372e5e80",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=1189d78d5ea94db4be437337a072b94d",
+      "number": "Q-0002-B5FF",
+      "total": 0.3,
+      "currency": "EUR"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_quotes",
+    "timestamp": "2026-12-12T15:36:19.883528+00:00",
+    "request": {
+      "tool": "list_quotes",
+      "arguments": {}
+    },
+    "response": {
+      "quotes": [
+        {
+          "id": "ec3bf68cd0214fee9d799792ca7c4c88",
+          "items": [
+            {
+              "quantity": 3,
+              "unit_price": 0.1,
+              "description": "Design"
+            }
+          ],
+          "total": 0.3,
+          "issued": "2026-12-12",
+          "number": "Q-0001-44CA",
+          "status": "open",
+          "expires": "2027-01-11",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 0.3,
+          "client_name": "Test Client",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=b2667e00c43740ed83127629a20d7ae4"
+        },
+        {
+          "id": "84a43621a3a0489e8447061c372e5e80",
+          "items": [
+            {
+              "quantity": 3,
+              "unit_price": 0.1,
+              "description": "Design"
+            }
+          ],
+          "total": 0.3,
+          "issued": "2026-12-12",
+          "number": "Q-0002-B5FF",
+          "status": "open",
+          "expires": "2027-01-11",
+          "business": {
+            "currency": "EUR",
+            "business_name": "Synthetic Video Studio"
+          },
+          "currency": "EUR",
+          "subtotal": 0.3,
+          "client_name": "Test Client Two",
+          "link": "https://sakkesakke.github.io/quicktools-web/?page=1189d78d5ea94db4be437337a072b94d"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "convert_quote_to_invoice",
+    "timestamp": "2026-12-12T15:36:20.447810+00:00",
+    "request": {
+      "tool": "convert_quote_to_invoice",
+      "arguments": {
+        "quote": "ec3bf68cd0214fee9d799792ca7c4c88"
+      }
+    },
+    "response": {
+      "invoice_id": "c87b032c07bf43f296039231f329518d",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=85ff19340b8e486382858b68960cc21b",
+      "number": "INV-0003-611F",
+      "total": 0.3,
+      "currency": "EUR"
+    },
+    "http_status": 200
+  }
+]

@@ -1,0 +1,209 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Invoices | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Invoices</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="invoice.mp4" type="video/mp4"><track kind="captions" src="invoice.vtt" srclang="en" label="English"></video><p>60 seconds · 4 MCP tool methods exercised · <a href="invoice.mp4" download>Download MP4</a> · <a href="invoice.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.452209+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:48.168805+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_invoice&quot;,
+    &quot;arguments&quot;: {
+      &quot;client_name&quot;: &quot;Test Client&quot;,
+      &quot;items&quot;: [
+        {
+          &quot;description&quot;: &quot;Design&quot;,
+          &quot;quantity&quot;: 1,
+          &quot;unit_price&quot;: 40
+        }
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;invoice_id&quot;: &quot;6af891ab15b546a896ac2119d30e6ad6&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c&quot;,
+    &quot;number&quot;: &quot;INV-0001-BA1D&quot;,
+    &quot;total&quot;: 40,
+    &quot;currency&quot;: &quot;EUR&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:48.774838+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_invoice&quot;,
+    &quot;arguments&quot;: {
+      &quot;client_name&quot;: &quot;Test Client Two&quot;,
+      &quot;items&quot;: [
+        {
+          &quot;description&quot;: &quot;Design&quot;,
+          &quot;quantity&quot;: 1,
+          &quot;unit_price&quot;: 40
+        }
+      ]
+    }
+  },
+  &quot;response&quot;: {
+    &quot;invoice_id&quot;: &quot;f2d3acad1fd74a0ca8ff14b27ab1b42e&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=061e15a28db84c7ca5fc4911d27acd16&quot;,
+    &quot;number&quot;: &quot;INV-0002-3999&quot;,
+    &quot;total&quot;: 40,
+    &quot;currency&quot;: &quot;EUR&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>save_business_profile · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;save_business_profile&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:27.248077+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;save_business_profile&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;,
+      &quot;currency&quot;: &quot;EUR&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;saved&quot;: true,
+    &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>list_invoices · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;list_invoices&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:27.714123+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;list_invoices&quot;,
+    &quot;arguments&quot;: {}
+  },
+  &quot;response&quot;: {
+    &quot;invoices&quot;: [
+      {
+        &quot;id&quot;: &quot;6af891ab15b546a896ac2119d30e6ad6&quot;,
+        &quot;due&quot;: &quot;2026-12-26&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;quantity&quot;: 1,
+            &quot;unit_price&quot;: 40,
+            &quot;description&quot;: &quot;Design&quot;
+          }
+        ],
+        &quot;total&quot;: 40,
+        &quot;issued&quot;: &quot;2026-12-12&quot;,
+        &quot;number&quot;: &quot;INV-0001-BA1D&quot;,
+        &quot;status&quot;: &quot;unpaid&quot;,
+        &quot;business&quot;: {
+          &quot;currency&quot;: &quot;EUR&quot;,
+          &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;
+        },
+        &quot;currency&quot;: &quot;EUR&quot;,
+        &quot;subtotal&quot;: 40,
+        &quot;client_name&quot;: &quot;Test Client&quot;,
+        &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c&quot;
+      },
+      {
+        &quot;id&quot;: &quot;f2d3acad1fd74a0ca8ff14b27ab1b42e&quot;,
+        &quot;due&quot;: &quot;2026-12-26&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;quantity&quot;: 1,
+            &quot;unit_price&quot;: 40,
+            &quot;description&quot;: &quot;Design&quot;
+          }
+        ],
+        &quot;total&quot;: 40,
+        &quot;issued&quot;: &quot;2026-12-12&quot;,
+        &quot;number&quot;: &quot;INV-0002-3999&quot;,
+        &quot;status&quot;: &quot;unpaid&quot;,
+        &quot;business&quot;: {
+          &quot;currency&quot;: &quot;EUR&quot;,
+          &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;
+        },
+        &quot;currency&quot;: &quot;EUR&quot;,
+        &quot;subtotal&quot;: 40,
+        &quot;client_name&quot;: &quot;Test Client Two&quot;,
+        &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=061e15a28db84c7ca5fc4911d27acd16&quot;
+      },
+      {
+        &quot;id&quot;: &quot;c87b032c07bf43f296039231f329518d&quot;,
+        &quot;due&quot;: &quot;2026-12-26&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;quantity&quot;: 3,
+            &quot;unit_price&quot;: 0.1,
+            &quot;description&quot;: &quot;Design&quot;
+          }
+        ],
+        &quot;total&quot;: 0.3,
+        &quot;issued&quot;: &quot;2026-12-12&quot;,
+        &quot;number&quot;: &quot;INV-0003-611F&quot;,
+        &quot;status&quot;: &quot;unpaid&quot;,
+        &quot;business&quot;: {
+          &quot;currency&quot;: &quot;EUR&quot;,
+          &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;
+        },
+        &quot;currency&quot;: &quot;EUR&quot;,
+        &quot;subtotal&quot;: 0.3,
+        &quot;client_name&quot;: &quot;Test Client&quot;,
+        &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=85ff19340b8e486382858b68960cc21b&quot;
+      }
+    ]
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>mark_invoice_paid · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;mark_invoice_paid&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:28.335246+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;mark_invoice_paid&quot;,
+    &quot;arguments&quot;: {
+      &quot;invoice&quot;: &quot;6af891ab15b546a896ac2119d30e6ad6&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;id&quot;: &quot;6af891ab15b546a896ac2119d30e6ad6&quot;,
+    &quot;status&quot;: &quot;paid&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>list_invoices · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;list_invoices&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:36:28.834389+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;list_invoices&quot;,
+    &quot;arguments&quot;: {
+      &quot;status&quot;: &quot;paid&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;invoices&quot;: [
+      {
+        &quot;id&quot;: &quot;6af891ab15b546a896ac2119d30e6ad6&quot;,
+        &quot;due&quot;: &quot;2026-12-26&quot;,
+        &quot;items&quot;: [
+          {
+            &quot;quantity&quot;: 1,
+            &quot;unit_price&quot;: 40,
+            &quot;description&quot;: &quot;Design&quot;
+          }
+        ],
+        &quot;total&quot;: 40,
+        &quot;issued&quot;: &quot;2026-12-12&quot;,
+        &quot;number&quot;: &quot;INV-0001-BA1D&quot;,
+        &quot;status&quot;: &quot;paid&quot;,
+        &quot;business&quot;: {
+          &quot;currency&quot;: &quot;EUR&quot;,
+          &quot;business_name&quot;: &quot;Synthetic Video Studio&quot;
+        },
+        &quot;currency&quot;: &quot;EUR&quot;,
+        &quot;subtotal&quot;: 40,
+        &quot;client_name&quot;: &quot;Test Client&quot;,
+        &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=32f13f7e2c304e7fb0534dae7190de2c&quot;
+      }
+    ]
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

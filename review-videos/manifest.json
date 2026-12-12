@@ -1,0 +1,227 @@
+[
+  {
+    "group": "booking",
+    "title": "QuickTools Booking Page",
+    "seconds": 66,
+    "bytes": 205844,
+    "methods": [
+      "cancel_booking",
+      "create_booking_page",
+      "list_bookings",
+      "update_booking_page"
+    ]
+  },
+  {
+    "group": "links",
+    "title": "QuickTools Link in Bio",
+    "seconds": 60,
+    "bytes": 170692,
+    "methods": [
+      "create_link_page",
+      "get_link_stats",
+      "update_link_page"
+    ]
+  },
+  {
+    "group": "menu",
+    "title": "QuickTools QR Menu",
+    "seconds": 54,
+    "bytes": 168838,
+    "methods": [
+      "create_menu",
+      "get_menu",
+      "update_menu"
+    ]
+  },
+  {
+    "group": "quote",
+    "title": "QuickTools Quotes",
+    "seconds": 54,
+    "bytes": 154121,
+    "methods": [
+      "convert_quote_to_invoice",
+      "create_quote",
+      "list_quotes",
+      "save_business_profile"
+    ]
+  },
+  {
+    "group": "invoice",
+    "title": "QuickTools Invoices",
+    "seconds": 60,
+    "bytes": 182405,
+    "methods": [
+      "create_invoice",
+      "list_invoices",
+      "mark_invoice_paid",
+      "save_business_profile"
+    ]
+  },
+  {
+    "group": "loyalty",
+    "title": "QuickTools Loyalty Card",
+    "seconds": 48,
+    "bytes": 148174,
+    "methods": [
+      "create_loyalty_card",
+      "get_loyalty_stats",
+      "reset_staff_pin"
+    ]
+  },
+  {
+    "group": "vouchers",
+    "title": "QuickTools Gift Vouchers",
+    "seconds": 60,
+    "bytes": 198967,
+    "methods": [
+      "create_gift_voucher",
+      "list_vouchers",
+      "redeem_voucher",
+      "reset_staff_pin"
+    ]
+  },
+  {
+    "group": "orders",
+    "title": "QuickTools Order Page",
+    "seconds": 66,
+    "bytes": 201670,
+    "methods": [
+      "create_order_page",
+      "list_orders",
+      "mark_order_done",
+      "update_order_page"
+    ]
+  },
+  {
+    "group": "tickets",
+    "title": "QuickTools Event Tickets",
+    "seconds": 54,
+    "bytes": 161317,
+    "methods": [
+      "close_event",
+      "create_event",
+      "list_attendees"
+    ]
+  },
+  {
+    "group": "sign",
+    "title": "QuickTools E-Sign",
+    "seconds": 54,
+    "bytes": 179595,
+    "methods": [
+      "create_signature_request",
+      "get_signature_status"
+    ]
+  },
+  {
+    "group": "rota",
+    "title": "QuickTools Staff Rota",
+    "seconds": 60,
+    "bytes": 185526,
+    "methods": [
+      "create_rota",
+      "get_rota",
+      "update_rota"
+    ]
+  },
+  {
+    "group": "intake",
+    "title": "QuickTools Client Intake",
+    "seconds": 54,
+    "bytes": 176424,
+    "methods": [
+      "close_intake_form",
+      "create_intake_form",
+      "list_intake_answers"
+    ]
+  },
+  {
+    "group": "timesheet",
+    "title": "QuickTools Timesheet",
+    "seconds": 54,
+    "bytes": 162923,
+    "methods": [
+      "delete_time_entry",
+      "get_time_report",
+      "log_time"
+    ]
+  },
+  {
+    "group": "waitlist",
+    "title": "QuickTools Waitlist",
+    "seconds": 54,
+    "bytes": 156236,
+    "methods": [
+      "close_waitlist",
+      "create_waitlist",
+      "get_waitlist"
+    ]
+  },
+  {
+    "group": "expenses",
+    "title": "QuickTools Expense Log",
+    "seconds": 54,
+    "bytes": 167938,
+    "methods": [
+      "delete_expense",
+      "get_expense_report",
+      "log_expense"
+    ]
+  },
+  {
+    "group": "signup",
+    "title": "QuickTools Sign-Up Sheets",
+    "seconds": 54,
+    "bytes": 159650,
+    "methods": [
+      "close_signup_sheet",
+      "create_signup_sheet",
+      "get_signup_responses"
+    ]
+  },
+  {
+    "group": "flashcards",
+    "title": "QuickTools Flashcards",
+    "seconds": 60,
+    "bytes": 177175,
+    "methods": [
+      "add_flashcards",
+      "create_flashcard_deck",
+      "get_due_flashcards",
+      "record_flashcard_review"
+    ]
+  },
+  {
+    "group": "reviews",
+    "title": "QuickTools Testimonials",
+    "seconds": 60,
+    "bytes": 188658,
+    "methods": [
+      "approve_testimonials",
+      "create_testimonial_page",
+      "list_testimonials"
+    ]
+  },
+  {
+    "group": "qr",
+    "title": "QuickTools QR Codes",
+    "seconds": 78,
+    "bytes": 254604,
+    "methods": [
+      "create_qr_code",
+      "get_qr_stats",
+      "update_qr_code"
+    ]
+  },
+  {
+    "group": "poll",
+    "title": "QuickTools Date Poll",
+    "seconds": 54,
+    "bytes": 158496,
+    "methods": [
+      "close_date_poll",
+      "create_date_poll",
+      "get_poll_results"
+    ]
+  }
+]

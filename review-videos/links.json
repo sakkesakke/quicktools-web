@@ -1,0 +1,121 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.450762+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:26.575922+00:00",
+    "request": {
+      "tool": "create_link_page",
+      "arguments": {
+        "title": "Synthetic links",
+        "links": [
+          {
+            "label": "Example",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    "response": {
+      "page_id": "1a6e956dd4c4472cb27904ab999dfb09",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=18953795d2394d0aba19cbce21b71379"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:27.679240+00:00",
+    "request": {
+      "tool": "create_link_page",
+      "arguments": {
+        "title": "Synthetic links Two",
+        "links": [
+          {
+            "label": "Example",
+            "url": "https://example.com"
+          }
+        ]
+      }
+    },
+    "response": {
+      "page_id": "78b7728bb90a44c298416a1c5db45f3e",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=0039e4b805a945f5863c127242f80f9f"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_link_stats",
+    "timestamp": "2026-12-12T15:36:00.585103+00:00",
+    "request": {
+      "tool": "get_link_stats",
+      "arguments": {
+        "page": "1a6e956dd4c4472cb27904ab999dfb09"
+      }
+    },
+    "response": {
+      "clicks": {},
+      "page_id": "1a6e956dd4c4472cb27904ab999dfb09",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=18953795d2394d0aba19cbce21b71379"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_link_page",
+    "timestamp": "2026-12-12T15:36:01.305761+00:00",
+    "request": {
+      "tool": "update_link_page",
+      "arguments": {
+        "page": "1a6e956dd4c4472cb27904ab999dfb09",
+        "title": "Updated synthetic links"
+      }
+    },
+    "response": {
+      "updated": true,
+      "page_id": "1a6e956dd4c4472cb27904ab999dfb09",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=18953795d2394d0aba19cbce21b71379"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Open the public link",
+    "timestamp": "2026-12-12T15:36:06.193436+00:00",
+    "request": {
+      "method": "GET",
+      "path": "/click/[public example]/0"
+    },
+    "response": {
+      "redirect": "https://example.com"
+    },
+    "http_status": 302
+  },
+  {
+    "title": "get_link_stats",
+    "timestamp": "2026-12-12T15:36:06.641649+00:00",
+    "request": {
+      "tool": "get_link_stats",
+      "arguments": {
+        "page": "1a6e956dd4c4472cb27904ab999dfb09"
+      }
+    },
+    "response": {
+      "clicks": {
+        "0": 1
+      },
+      "page_id": "1a6e956dd4c4472cb27904ab999dfb09",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=18953795d2394d0aba19cbce21b71379"
+    },
+    "http_status": 200
+  }
+]

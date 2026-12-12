@@ -1,0 +1,133 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.450395+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:33:18.436965+00:00",
+    "request": {
+      "tool": "create_booking_page",
+      "arguments": {
+        "title": "Synthetic booking",
+        "ask_phone": false
+      }
+    },
+    "response": {
+      "page_id": "11648a9885bf4d9b9181e172882ede91",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=ec81f2b0c310495fa3e67ca11bcea9b8"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:33:19.550724+00:00",
+    "request": {
+      "tool": "create_booking_page",
+      "arguments": {
+        "title": "Synthetic booking Two",
+        "ask_phone": false
+      }
+    },
+    "response": {
+      "page_id": "cefc608b874f432986adad07b5cb7eb9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=2f798960248846a794ee863ac6d90506"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:35:46.025652+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "email": "guest@example.com",
+        "slot": "2026-12-14T09:00"
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_bookings",
+    "timestamp": "2026-12-12T15:35:52.004823+00:00",
+    "request": {
+      "tool": "list_bookings",
+      "arguments": {
+        "page_id": "11648a9885bf4d9b9181e172882ede91"
+      }
+    },
+    "response": {
+      "bookings": [
+        {
+          "id": "2dd67f25848040d5b293b68066fa0f29",
+          "name": "Demo Guest",
+          "slot": "2026-12-14T09:00",
+          "email": "guest@example.com",
+          "created": "2026-12-12T15:35:45.816Z"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_booking_page",
+    "timestamp": "2026-12-12T15:35:52.615992+00:00",
+    "request": {
+      "tool": "update_booking_page",
+      "arguments": {
+        "page_id": "11648a9885bf4d9b9181e172882ede91",
+        "duration_minutes": 45
+      }
+    },
+    "response": {
+      "updated": true,
+      "page_id": "11648a9885bf4d9b9181e172882ede91",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=ec81f2b0c310495fa3e67ca11bcea9b8"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "cancel_booking",
+    "timestamp": "2026-12-12T15:35:53.209759+00:00",
+    "request": {
+      "tool": "cancel_booking",
+      "arguments": {
+        "page_id": "11648a9885bf4d9b9181e172882ede91",
+        "booking_id": "2dd67f25848040d5b293b68066fa0f29"
+      }
+    },
+    "response": {
+      "cancelled": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_bookings",
+    "timestamp": "2026-12-12T15:35:53.893052+00:00",
+    "request": {
+      "tool": "list_bookings",
+      "arguments": {
+        "page_id": "11648a9885bf4d9b9181e172882ede91"
+      }
+    },
+    "response": {
+      "bookings": []
+    },
+    "http_status": 200
+  }
+]

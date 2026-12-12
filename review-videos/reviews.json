@@ -1,0 +1,129 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.455652+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:24.348106+00:00",
+    "request": {
+      "tool": "create_testimonial_page",
+      "arguments": {
+        "business_name": "Synthetic Cafe"
+      }
+    },
+    "response": {
+      "wall_id": "1e3204b3544441b79887a652e5d79f87",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=ff1b223539a140de83bf7c5c122de1b2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:25.407020+00:00",
+    "request": {
+      "tool": "create_testimonial_page",
+      "arguments": {
+        "business_name": "Synthetic Cafe Two"
+      }
+    },
+    "response": {
+      "wall_id": "86406b07cfa94a79984b3c1e34a46521",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=a448ef8a9df8405eb979e3083408ec9b"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:38:41.102375+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "text": "Synthetic review for testing consent and approval.",
+        "rating": 5,
+        "consent": true
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_testimonials",
+    "timestamp": "2026-12-12T15:38:46.906719+00:00",
+    "request": {
+      "tool": "list_testimonials",
+      "arguments": {
+        "wall_id": "1e3204b3544441b79887a652e5d79f87"
+      }
+    },
+    "response": {
+      "reviews": [
+        {
+          "id": "5c1d592bb665497aae8f74e6aa4621f7",
+          "name": "Demo Guest",
+          "text": "Synthetic review for testing consent and approval.",
+          "rating": 5,
+          "status": "new",
+          "consent": true,
+          "created": "2026-12-12T15:38:40.953Z"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "approve_testimonials",
+    "timestamp": "2026-12-12T15:38:47.487238+00:00",
+    "request": {
+      "tool": "approve_testimonials",
+      "arguments": {
+        "wall_id": "1e3204b3544441b79887a652e5d79f87",
+        "all_new": true
+      }
+    },
+    "response": {
+      "changed": 1,
+      "wall_id": "1e3204b3544441b79887a652e5d79f87",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=ff1b223539a140de83bf7c5c122de1b2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_testimonials",
+    "timestamp": "2026-12-12T15:38:47.940505+00:00",
+    "request": {
+      "tool": "list_testimonials",
+      "arguments": {
+        "wall_id": "1e3204b3544441b79887a652e5d79f87"
+      }
+    },
+    "response": {
+      "reviews": [
+        {
+          "id": "5c1d592bb665497aae8f74e6aa4621f7",
+          "name": "Demo Guest",
+          "text": "Synthetic review for testing consent and approval.",
+          "rating": 5,
+          "status": "approved",
+          "consent": true,
+          "created": "2026-12-12T15:38:40.953Z"
+        }
+      ]
+    },
+    "http_status": 200
+  }
+]

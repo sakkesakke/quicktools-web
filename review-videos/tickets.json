@@ -1,0 +1,109 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.452980+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:18.135975+00:00",
+    "request": {
+      "tool": "create_event",
+      "arguments": {
+        "title": "Synthetic Meetup",
+        "when": "Tomorrow",
+        "where": "Test venue",
+        "capacity": 1
+      }
+    },
+    "response": {
+      "event_id": "12fd0940b0024afc85c4f576e630950c",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=a0a6de56aeac410493daa6455789d1a3"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:19.247431+00:00",
+    "request": {
+      "tool": "create_event",
+      "arguments": {
+        "title": "Synthetic Meetup Two",
+        "when": "Tomorrow",
+        "where": "Test venue",
+        "capacity": 1
+      }
+    },
+    "response": {
+      "event_id": "cc0abaa4cd8f448188569ab94c750393",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=d961df8590ed49b18cc1212d661bcc68"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:37:03.716503+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "email": "guest@example.com"
+      }
+    },
+    "response": {
+      "saved": true,
+      "ticket": "902447d4f09a407586beb886803d7f13"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_attendees",
+    "timestamp": "2026-12-12T15:37:08.763886+00:00",
+    "request": {
+      "tool": "list_attendees",
+      "arguments": {
+        "event_id": "12fd0940b0024afc85c4f576e630950c"
+      }
+    },
+    "response": {
+      "attendees": [
+        {
+          "id": "b8dc29315abf4443ac0cf96a9d8c9ab4",
+          "name": "Demo Guest",
+          "email": "guest@example.com",
+          "ticket": "902447d4f09a407586beb886803d7f13",
+          "created": "2026-12-12T15:37:03.570Z",
+          "checked_in": false
+        }
+      ],
+      "capacity": 1,
+      "count": 1
+    },
+    "http_status": 200
+  },
+  {
+    "title": "close_event",
+    "timestamp": "2026-12-12T15:37:09.574985+00:00",
+    "request": {
+      "tool": "close_event",
+      "arguments": {
+        "event_id": "12fd0940b0024afc85c4f576e630950c"
+      }
+    },
+    "response": {
+      "closed": true,
+      "id": "12fd0940b0024afc85c4f576e630950c"
+    },
+    "http_status": 200
+  }
+]

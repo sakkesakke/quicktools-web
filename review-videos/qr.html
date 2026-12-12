@@ -1,0 +1,132 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools QR Codes | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools QR Codes</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="qr.mp4" type="video/mp4"><track kind="captions" src="qr.vtt" srclang="en" label="English"></video><p>78 seconds · 3 MCP tool methods exercised · <a href="qr.mp4" download>Download MP4</a> · <a href="qr.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.455904+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:32.006381+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_qr_code&quot;,
+    &quot;arguments&quot;: {
+      &quot;target_url&quot;: &quot;https://example.com&quot;,
+      &quot;label&quot;: &quot;Synthetic QR&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;qr_id&quot;: &quot;a7d14da15cd34dd9bbdf9b29d87a2f41&quot;,
+    &quot;link&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/ceb4faa7238242869ce5302aec7d45cb&quot;,
+    &quot;png&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.png&quot;,
+    &quot;svg&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.svg&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:35:32.850542+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_qr_code&quot;,
+    &quot;arguments&quot;: {
+      &quot;target_url&quot;: &quot;https://example.com&quot;,
+      &quot;label&quot;: &quot;Synthetic QR Two&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;qr_id&quot;: &quot;b75bc4b404db4b1f937cfc6f964daec7&quot;,
+    &quot;link&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/3b2695ab28a54dd9828f983c49675f93&quot;,
+    &quot;png&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/3b2695ab28a54dd9828f983c49675f93.png&quot;,
+    &quot;svg&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/3b2695ab28a54dd9828f983c49675f93.svg&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>get_qr_stats · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_qr_stats&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:53.271669+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_qr_stats&quot;,
+    &quot;arguments&quot;: {
+      &quot;qr_id&quot;: &quot;a7d14da15cd34dd9bbdf9b29d87a2f41&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;scans&quot;: 0,
+    &quot;per_day&quot;: {},
+    &quot;target_url&quot;: &quot;https://example.com&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>update_qr_code · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;update_qr_code&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:53.963801+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;update_qr_code&quot;,
+    &quot;arguments&quot;: {
+      &quot;qr_id&quot;: &quot;a7d14da15cd34dd9bbdf9b29d87a2f41&quot;,
+      &quot;target_url&quot;: &quot;https://example.org&quot;,
+      &quot;label&quot;: &quot;Updated video QR&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;updated&quot;: true,
+    &quot;qr_id&quot;: &quot;a7d14da15cd34dd9bbdf9b29d87a2f41&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=ceb4faa7238242869ce5302aec7d45cb&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Scan the updated QR code · HTTP 302</summary><pre>{
+  &quot;title&quot;: &quot;Scan the updated QR code&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:38:59.386030+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;url&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/ceb4faa7238242869ce5302aec7d45cb&quot;
+  },
+  &quot;response&quot;: {
+    &quot;redirect&quot;: &quot;https://example.org&quot;
+  },
+  &quot;http_status&quot;: 302
+}</pre></details><details><summary>get_qr_stats · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;get_qr_stats&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:05.217198+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;get_qr_stats&quot;,
+    &quot;arguments&quot;: {
+      &quot;qr_id&quot;: &quot;a7d14da15cd34dd9bbdf9b29d87a2f41&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;scans&quot;: 1,
+    &quot;per_day&quot;: {
+      &quot;2026-12-12&quot;: 1
+    },
+    &quot;target_url&quot;: &quot;https://example.org&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Download QR image: PNG · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Download QR image: PNG&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:11.232121+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;url&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.png&quot;
+  },
+  &quot;response&quot;: {
+    &quot;content_type&quot;: &quot;image/png&quot;,
+    &quot;bytes&quot;: 2282
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Download QR image: SVG · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Download QR image: SVG&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:39:12.664827+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;GET&quot;,
+    &quot;url&quot;: &quot;https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.svg&quot;
+  },
+  &quot;response&quot;: {
+    &quot;content_type&quot;: &quot;image/svg+xml&quot;,
+    &quot;bytes&quot;: 2936
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

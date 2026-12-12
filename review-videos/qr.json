@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.455904+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:32.006381+00:00",
+    "request": {
+      "tool": "create_qr_code",
+      "arguments": {
+        "target_url": "https://example.com",
+        "label": "Synthetic QR"
+      }
+    },
+    "response": {
+      "qr_id": "a7d14da15cd34dd9bbdf9b29d87a2f41",
+      "link": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/ceb4faa7238242869ce5302aec7d45cb",
+      "png": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.png",
+      "svg": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.svg"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:32.850542+00:00",
+    "request": {
+      "tool": "create_qr_code",
+      "arguments": {
+        "target_url": "https://example.com",
+        "label": "Synthetic QR Two"
+      }
+    },
+    "response": {
+      "qr_id": "b75bc4b404db4b1f937cfc6f964daec7",
+      "link": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/3b2695ab28a54dd9828f983c49675f93",
+      "png": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/3b2695ab28a54dd9828f983c49675f93.png",
+      "svg": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/3b2695ab28a54dd9828f983c49675f93.svg"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_qr_stats",
+    "timestamp": "2026-12-12T15:38:53.271669+00:00",
+    "request": {
+      "tool": "get_qr_stats",
+      "arguments": {
+        "qr_id": "a7d14da15cd34dd9bbdf9b29d87a2f41"
+      }
+    },
+    "response": {
+      "scans": 0,
+      "per_day": {},
+      "target_url": "https://example.com"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "update_qr_code",
+    "timestamp": "2026-12-12T15:38:53.963801+00:00",
+    "request": {
+      "tool": "update_qr_code",
+      "arguments": {
+        "qr_id": "a7d14da15cd34dd9bbdf9b29d87a2f41",
+        "target_url": "https://example.org",
+        "label": "Updated video QR"
+      }
+    },
+    "response": {
+      "updated": true,
+      "qr_id": "a7d14da15cd34dd9bbdf9b29d87a2f41",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=ceb4faa7238242869ce5302aec7d45cb"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Scan the updated QR code",
+    "timestamp": "2026-12-12T15:38:59.386030+00:00",
+    "request": {
+      "method": "GET",
+      "url": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/go/ceb4faa7238242869ce5302aec7d45cb"
+    },
+    "response": {
+      "redirect": "https://example.org"
+    },
+    "http_status": 302
+  },
+  {
+    "title": "get_qr_stats",
+    "timestamp": "2026-12-12T15:39:05.217198+00:00",
+    "request": {
+      "tool": "get_qr_stats",
+      "arguments": {
+        "qr_id": "a7d14da15cd34dd9bbdf9b29d87a2f41"
+      }
+    },
+    "response": {
+      "scans": 1,
+      "per_day": {
+        "2026-12-12": 1
+      },
+      "target_url": "https://example.org"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Download QR image: PNG",
+    "timestamp": "2026-12-12T15:39:11.232121+00:00",
+    "request": {
+      "method": "GET",
+      "url": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.png"
+    },
+    "response": {
+      "content_type": "image/png",
+      "bytes": 2282
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Download QR image: SVG",
+    "timestamp": "2026-12-12T15:39:12.664827+00:00",
+    "request": {
+      "method": "GET",
+      "url": "https://tqhgyamklremlqpqnqny.supabase.co/functions/v1/quicktools/qr/ceb4faa7238242869ce5302aec7d45cb.svg"
+    },
+    "response": {
+      "content_type": "image/svg+xml",
+      "bytes": 2936
+    },
+    "http_status": 200
+  }
+]

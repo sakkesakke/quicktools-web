@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>QuickTools Event Tickets | QuickTools</title><style>body{margin:0;background:#0b1328;color:#e1eafc;font:17px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:40px 24px}a{color:#a8c2ff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12}h2{font-size:1.25rem}small,.muted{color:#b2c3df}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card,details{padding:22px;background:#15223b;border:1px solid #2d4168;border-radius:16px}.card a{display:block;font-weight:650}video{width:100%;background:#000;border-radius:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}summary{cursor:pointer}footer{margin-top:40px;padding-top:20px;border-top:1px solid #2d4168}.tag{display:inline-block;padding:5px 12px;background:#28468a;border-radius:99px;font-size:14px}</style></head><body><main><a href="../">QuickTools</a> · Said Amghar<p class="tag">Recorded API walkthrough</p><h1>QuickTools Event Tickets</h1><p>Actual authenticated MCP calls and public form actions recorded on 12 December 2026. The video presents their request and response data as readable excerpts, with captions. All examples are synthetic; credentials are omitted.</p><video controls playsinline preload="metadata"><source src="tickets.mp4" type="video/mp4"><track kind="captions" src="tickets.vtt" srclang="en" label="English"></video><p>54 seconds · 3 MCP tool methods exercised · <a href="tickets.mp4" download>Download MP4</a> · <a href="tickets.json">Full recorded trace</a></p><h2>Recorded steps</h2><details><summary>Authenticated connection · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Authenticated connection&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:33:01.452980+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;flow&quot;: &quot;OAuth 2.1 / S256 PKCE&quot;,
+    &quot;resource&quot;: &quot;QuickTools API&quot;,
+    &quot;credentials&quot;: &quot;omitted&quot;
+  },
+  &quot;response&quot;: {
+    &quot;authorization&quot;: &quot;completed&quot;,
+    &quot;unauthenticated_private_call&quot;: &quot;HTTP 401&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create the first synthetic example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create the first synthetic example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:34:18.135975+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_event&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic Meetup&quot;,
+      &quot;when&quot;: &quot;Tomorrow&quot;,
+      &quot;where&quot;: &quot;Test venue&quot;,
+      &quot;capacity&quot;: 1
+    }
+  },
+  &quot;response&quot;: {
+    &quot;event_id&quot;: &quot;12fd0940b0024afc85c4f576e630950c&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=a0a6de56aeac410493daa6455789d1a3&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Create a distinct second example · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Create a distinct second example&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:34:19.247431+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;create_event&quot;,
+    &quot;arguments&quot;: {
+      &quot;title&quot;: &quot;Synthetic Meetup Two&quot;,
+      &quot;when&quot;: &quot;Tomorrow&quot;,
+      &quot;where&quot;: &quot;Test venue&quot;,
+      &quot;capacity&quot;: 1
+    }
+  },
+  &quot;response&quot;: {
+    &quot;event_id&quot;: &quot;cc0abaa4cd8f448188569ab94c750393&quot;,
+    &quot;link&quot;: &quot;https://sakkesakke.github.io/quicktools-web/?page=d961df8590ed49b18cc1212d661bcc68&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>Public example response · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;Public example response&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:37:03.716503+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;method&quot;: &quot;POST&quot;,
+    &quot;path&quot;: &quot;/page/[public example]&quot;,
+    &quot;data&quot;: {
+      &quot;name&quot;: &quot;Demo Guest&quot;,
+      &quot;email&quot;: &quot;guest@example.com&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;saved&quot;: true,
+    &quot;ticket&quot;: &quot;902447d4f09a407586beb886803d7f13&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>list_attendees · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;list_attendees&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:37:08.763886+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;list_attendees&quot;,
+    &quot;arguments&quot;: {
+      &quot;event_id&quot;: &quot;12fd0940b0024afc85c4f576e630950c&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;attendees&quot;: [
+      {
+        &quot;id&quot;: &quot;b8dc29315abf4443ac0cf96a9d8c9ab4&quot;,
+        &quot;name&quot;: &quot;Demo Guest&quot;,
+        &quot;email&quot;: &quot;guest@example.com&quot;,
+        &quot;ticket&quot;: &quot;902447d4f09a407586beb886803d7f13&quot;,
+        &quot;created&quot;: &quot;2026-12-12T15:37:03.570Z&quot;,
+        &quot;checked_in&quot;: false
+      }
+    ],
+    &quot;capacity&quot;: 1,
+    &quot;count&quot;: 1
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><details><summary>close_event · HTTP 200</summary><pre>{
+  &quot;title&quot;: &quot;close_event&quot;,
+  &quot;timestamp&quot;: &quot;2026-12-12T15:37:09.574985+00:00&quot;,
+  &quot;request&quot;: {
+    &quot;tool&quot;: &quot;close_event&quot;,
+    &quot;arguments&quot;: {
+      &quot;event_id&quot;: &quot;12fd0940b0024afc85c4f576e630950c&quot;
+    }
+  },
+  &quot;response&quot;: {
+    &quot;closed&quot;: true,
+    &quot;id&quot;: &quot;12fd0940b0024afc85c4f576e630950c&quot;
+  },
+  &quot;http_status&quot;: 200
+}</pre></details><p><a href="./">All demonstrations</a></p><footer>Created and owned by Said Amghar · <a href="../privacy.html">Privacy</a> · <a href="../support.html">Support</a></footer></main></body></html>

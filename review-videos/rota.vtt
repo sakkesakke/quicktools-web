@@ -1,0 +1,26 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+QuickTools Staff Rota — recorded MCP API demonstration. Synthetic data only.
+
+00:00:06.000 --> 00:00:12.000
+Authenticated connection. HTTP 200.
+
+00:00:12.000 --> 00:00:18.000
+Create the first synthetic example. HTTP 200.
+
+00:00:18.000 --> 00:00:24.000
+Create a distinct second example. HTTP 200.
+
+00:00:24.000 --> 00:00:30.000
+Public example response. HTTP 200.
+
+00:00:30.000 --> 00:00:36.000
+get_rota. HTTP 200.
+
+00:00:36.000 --> 00:00:42.000
+update_rota. HTTP 200.
+
+00:00:42.000 --> 00:00:48.000
+get_rota. HTTP 200.
+

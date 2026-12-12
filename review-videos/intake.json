@@ -1,0 +1,153 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.454126+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:34:39.897179+00:00",
+    "request": {
+      "tool": "create_intake_form",
+      "arguments": {
+        "business_name": "Synthetic Photo",
+        "title": "Test wedding brief",
+        "questions": [
+          {
+            "label": "Names",
+            "required": true
+          },
+          {
+            "label": "Wedding date",
+            "type": "date"
+          },
+          {
+            "label": "Package",
+            "type": "choice",
+            "options": [
+              "Half day",
+              "Full day"
+            ]
+          },
+          {
+            "label": "Anything else",
+            "type": "long"
+          }
+        ]
+      }
+    },
+    "response": {
+      "form_id": "11b87a43195b42b0b1b10ca15a90b422",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=2578448b7da0483eaead6070be2eefcd"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:34:40.669311+00:00",
+    "request": {
+      "tool": "create_intake_form",
+      "arguments": {
+        "business_name": "Synthetic Photo",
+        "title": "Test wedding brief Two",
+        "questions": [
+          {
+            "label": "Names",
+            "required": true
+          },
+          {
+            "label": "Wedding date",
+            "type": "date"
+          },
+          {
+            "label": "Package",
+            "type": "choice",
+            "options": [
+              "Half day",
+              "Full day"
+            ]
+          },
+          {
+            "label": "Anything else",
+            "type": "long"
+          }
+        ]
+      }
+    },
+    "response": {
+      "form_id": "6e7f3726ffdf45889eb7cebaa0b26aa9",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=d7e97f6943b04254bbadd3b69af51387"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:37:39.858141+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "answers": {
+          "Names": "Demo Guest",
+          "Wedding date": "2027-01-15",
+          "Package": "Half day",
+          "Anything else": "Synthetic test response"
+        }
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "list_intake_answers",
+    "timestamp": "2026-12-12T15:37:47.409061+00:00",
+    "request": {
+      "tool": "list_intake_answers",
+      "arguments": {
+        "form_id": "11b87a43195b42b0b1b10ca15a90b422"
+      }
+    },
+    "response": {
+      "total": 1,
+      "answers": [
+        {
+          "id": "2c9a910147504e3ab842cfab90ad1aa9",
+          "answers": {
+            "Names": "Demo Guest",
+            "Package": "Half day",
+            "Wedding date": "2027-01-15",
+            "Anything else": "Synthetic test response"
+          },
+          "created": "2026-12-12T15:37:39.710Z"
+        }
+      ]
+    },
+    "http_status": 200
+  },
+  {
+    "title": "close_intake_form",
+    "timestamp": "2026-12-12T15:37:48.096452+00:00",
+    "request": {
+      "tool": "close_intake_form",
+      "arguments": {
+        "form_id": "11b87a43195b42b0b1b10ca15a90b422"
+      }
+    },
+    "response": {
+      "closed": true,
+      "id": "11b87a43195b42b0b1b10ca15a90b422"
+    },
+    "http_status": 200
+  }
+]

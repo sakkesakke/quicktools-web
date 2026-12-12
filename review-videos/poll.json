@@ -1,0 +1,127 @@
+[
+  {
+    "title": "Authenticated connection",
+    "timestamp": "2026-12-12T15:33:01.456366+00:00",
+    "request": {
+      "flow": "OAuth 2.1 / S256 PKCE",
+      "resource": "QuickTools API",
+      "credentials": "omitted"
+    },
+    "response": {
+      "authorization": "completed",
+      "unauthenticated_private_call": "HTTP 401"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create the first synthetic example",
+    "timestamp": "2026-12-12T15:35:38.741579+00:00",
+    "request": {
+      "tool": "create_date_poll",
+      "arguments": {
+        "title": "Synthetic dinner",
+        "options": [
+          "Monday",
+          "Tuesday"
+        ]
+      }
+    },
+    "response": {
+      "poll_id": "1af859be9c1142538885aa6ef27b62e5",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=62b51b80f6a848f6a0799e51ab8491b2"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Create a distinct second example",
+    "timestamp": "2026-12-12T15:35:39.745448+00:00",
+    "request": {
+      "tool": "create_date_poll",
+      "arguments": {
+        "title": "Synthetic dinner Two",
+        "options": [
+          "Monday",
+          "Tuesday"
+        ]
+      }
+    },
+    "response": {
+      "poll_id": "1c2785849fb74954b5f178aab7c52d77",
+      "link": "https://sakkesakke.github.io/quicktools-web/?page=17c34da097c44bb294a49dffd32a55c4"
+    },
+    "http_status": 200
+  },
+  {
+    "title": "Public example response",
+    "timestamp": "2026-12-12T15:39:13.401324+00:00",
+    "request": {
+      "method": "POST",
+      "path": "/page/[public example]",
+      "data": {
+        "name": "Demo Guest",
+        "votes": {
+          "Monday": "yes",
+          "Tuesday": "maybe"
+        }
+      }
+    },
+    "response": {
+      "saved": true
+    },
+    "http_status": 200
+  },
+  {
+    "title": "get_poll_results",
+    "timestamp": "2026-12-12T15:39:20.630171+00:00",
+    "request": {
+      "tool": "get_poll_results",
+      "arguments": {
+        "poll_id": "1af859be9c1142538885aa6ef27b62e5"
+      }
+    },
+    "response": {
+      "votes": {
+        "Monday": {
+          "yes": 1,
+          "maybe": 0,
+          "no": 0
+        },
+        "Tuesday": {
+          "yes": 0,
+          "maybe": 1,
+          "no": 0
+        }
+      },
+      "best_option": "Monday",
+      "responses": [
+        {
+          "id": "049c9b43b141437c802d3e88bfd1b7e5",
+          "name": "Demo Guest",
+          "votes": {
+            "Monday": "yes",
+            "Tuesday": "maybe"
+          },
+          "created": "2026-12-12T15:39:13.257Z"
+        }
+      ],
+      "closed": false
+    },
+    "http_status": 200
+  },
+  {
+    "title": "close_date_poll",
+    "timestamp": "2026-12-12T15:39:21.259120+00:00",
+    "request": {
+      "tool": "close_date_poll",
+      "arguments": {
+        "poll_id": "1af859be9c1142538885aa6ef27b62e5",
+        "chosen_option": "Monday"
+      }
+    },
+    "response": {
+      "closed": true,
+      "id": "1af859be9c1142538885aa6ef27b62e5"
+    },
+    "http_status": 200
+  }
+]
