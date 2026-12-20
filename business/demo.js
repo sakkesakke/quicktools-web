@@ -16,3 +16,5 @@ $('#example-form').addEventListener('submit',event=>{
 });
 $('#redeem-example').addEventListener('click',()=>{$('#voucher-status').textContent='Used';$('#redeem-example').disabled=true;announce('The local example is marked used. No real voucher was changed.');});
 $('#reset-example').addEventListener('click',()=>{$('#voucher-status').textContent='Open';$('#redeem-example').disabled=false;announce('Local voucher example reset to open.');});
+// Keep the existing photography default unless the voucher example was requested.
+if(new URLSearchParams(window.location.search).get('example')==='voucher')$('[data-demo="voucher"]').click();
