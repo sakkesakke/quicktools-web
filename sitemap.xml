@@ -6,6 +6,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/bedrijven/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/entreprises/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/unternehmen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/bedrijven/</loc>
@@ -13,6 +14,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/bedrijven/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/entreprises/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/unternehmen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/entreprises/</loc>
@@ -20,6 +22,7 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/bedrijven/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/entreprises/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/unternehmen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/empresas/</loc>
@@ -27,6 +30,15 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/bedrijven/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/entreprises/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/unternehmen/"/>
+  </url>
+  <url>
+    <loc>https://sakkesakke.github.io/quicktools-web/unternehmen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/business/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/bedrijven/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/entreprises/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/empresas/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/unternehmen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/fotografen/</loc>
