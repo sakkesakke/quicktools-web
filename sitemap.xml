@@ -51,17 +51,39 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/"/>
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/"/>
+  </url>
+  <url>
+    <loc>https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/"/>
+  </url>
+  <url>
+    <loc>https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://sakkesakke.github.io/quicktools-web/klantintake-sjablonen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://sakkesakke.github.io/quicktools-web/plantillas-solicitudes/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://sakkesakke.github.io/quicktools-web/vorlagen-kundenanfragen/"/>
   </url>
 </urlset>
