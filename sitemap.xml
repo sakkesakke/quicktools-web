@@ -48,5 +48,12 @@
   </url>
   <url>
     <loc>https://sakkesakke.github.io/quicktools-web/intake-templates/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
+  </url>
+  <url>
+    <loc>https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sakkesakke.github.io/quicktools-web/intake-templates/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://sakkesakke.github.io/quicktools-web/modeles-demandes-clients/"/>
   </url>
 </urlset>
