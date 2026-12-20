@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s);
-const examples={photo:{name:'Photography brief',questions:['What kind of shoot?','Preferred date or period?','Where will it take place?','Anything practical to agree?'],answers:['Team portraits','Early January','Our studio','Six people, plain background']},event:{name:'Event preparation',questions:['What kind of event?','Preferred date or period?','Where will it take place?','What should we discuss?'],answers:['Team celebration','A weekday in January','Our meeting room','20 guests, music and a short welcome']}};
+const examples={photo:{name:'Photography brief',questions:['What kind of shoot?','Preferred date or period?','Where will it take place?','Anything practical to agree?'],answers:['Team portraits','Early January','Our studio','Six people, plain background']},event:{name:'Event preparation',questions:['What kind of event?','Preferred date or period?','Where will it take place?','What should we discuss?'],answers:['Team celebration','A weekday in January','Our meeting room','20 guests, music and a short welcome']},workshop:{name:'Adult workshop brief',questions:['Which creative activity?','Approximately how many adults?','Preferred date or period?','Studio or external venue?'],answers:['Pottery class','12 adults','Next Friday','At your studio']}};
 let current='photo';
 const announce=text=>{$('#demo-status').textContent=text;};
 for(const button of document.querySelectorAll('[data-demo]'))button.addEventListener('click',()=>{
@@ -16,5 +16,6 @@ $('#example-form').addEventListener('submit',event=>{
 });
 $('#redeem-example').addEventListener('click',()=>{$('#voucher-status').textContent='Used';$('#redeem-example').disabled=true;announce('The local example is marked used. No real voucher was changed.');});
 $('#reset-example').addEventListener('click',()=>{$('#voucher-status').textContent='Open';$('#redeem-example').disabled=false;announce('Local voucher example reset to open.');});
-// Keep the existing photography default unless the voucher example was requested.
-if(new URLSearchParams(window.location.search).get('example')==='voucher')$('[data-demo="voucher"]').click();
+// Keep the default photography illustration; only open recognised examples.
+const requested=new URLSearchParams(window.location.search).get('example');
+if(requested==='voucher'||requested==='workshop')$('[data-demo="'+requested+'"]').click();
