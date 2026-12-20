@@ -1,0 +1,42 @@
+QUICKTOOLS — FREE FIVE-CASE VOUCHER WORKFLOW TEST
+https://sakkesakke.github.io/quicktools-web/gift-vouchers/#voucher-test
+Created by Said Amghar. No registration or payment is required for this resource.
+
+PURPOSE
+Rehearse a single-use voucher workflow for adult services with made-up cases on paper or in a separate sample workflow. No production records or real codes; do not issue, sell or redeem actual vouchers during these tests. The expected business actions below are not a claim of automatic product functionality.
+
+1. ISSUED AND STILL OPEN
+Fictional case A: one adult portrait session; payment independently confirmed; status open.
+Expected business action: Check that the agreed service matches and the code is open before providing the service. After actual use, an authorised person marks it used once.
+Record: right record found? [ ]  clear next step? [ ]  repeat redemption avoided? [ ]
+Gap to discuss: ________________________
+
+2. ALREADY USED
+Fictional case B: one previous redemption is recorded; the holder asks to redeem again.
+Expected business action: Do not mark it used a second time. Check the record, then resolve any dispute in your own business process.
+Record: right record found? [ ]  clear next step? [ ]  repeat redemption avoided? [ ]
+Gap to discuss: ________________________
+
+3. CODE NOT RECOGNISED
+Fictional case C: the presented identifier cannot be matched to an issued voucher.
+Expected business action: Pause and investigate the original issue record. Do not create or redeem a new voucher just to clear the exception.
+Record: right record found? [ ]  clear next step? [ ]  repeat redemption avoided? [ ]
+Gap to discuss: ________________________
+
+4. PAYMENT STILL PENDING
+Fictional case D: the payment has not been confirmed in the seller's existing payment system.
+Expected business action: Do not issue a real voucher based on a promise of payment. Confirm payment separately first.
+Record: right record found? [ ]  clear next step? [ ]  repeat redemption avoided? [ ]
+Gap to discuss: ________________________
+
+5. DIFFERENT SERVICE OR PARTIAL USE
+Fictional case E: the holder requests a different service or wants to save a remaining balance.
+Expected business action: Pause and use your own agreed terms and process. This single-use workflow does not support partial balances or automatic exchanges.
+Record: right record found? [ ]  clear next step? [ ]  repeat redemption avoided? [ ]
+Gap to discuss: ________________________
+
+REVIEW
+Compare your existing process with the cases. If it works reliably, keep it. If a recurring gap remains, note which case and how often the task occurs. Account availability and any ChatGPT subscription are separate. QuickTools does not process payment, handle partial balances, automate messages or replace your own business decisions.
+
+OPTIONAL PERSONAL HELP
+For businesses outside Morocco only. Ask Said Amghar at info@sakkemoto.com for a free initial fit discussion. Tell him your business, country, current process, approximate monthly voucher volume and the case causing difficulty, without actual customer or payment details. No order or mailing-list enrolment. Optional human setup is proposed at EUR149 once for one agreed workflow, fictitious test and walkthrough; separate written quote confirms scope, applicable taxes, schedule, account availability and payment before agreement. Extra work is separate. No guaranteed results or ongoing support. This is the creator's own commercial offer, not an independent recommendation.
