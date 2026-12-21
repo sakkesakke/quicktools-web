@@ -1,0 +1,14 @@
+/* Scoped to the translated practice example, not the sales layout. */
+.local-intake {border:1px solid var(--line);background:#eeece4;padding:clamp(18px,4vw,34px)}
+.local-intake[hidden],.local-intake [hidden]{display:none!important}
+.local-intake-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 24px}
+.local-intake-fields label{display:flex;flex-direction:column;gap:8px;font-size:14px}
+.local-intake-fields input{width:100%;box-sizing:border-box;min-height:46px;font:inherit;font-size:16px;padding:12px;background:var(--paper);color:var(--ink);border:1px solid #9da38f}
+.local-intake button{font:inherit;cursor:pointer;white-space:normal}
+.local-intake .local-reset{min-height:46px;padding:12px 18px;font:inherit;border:1px solid var(--line);background:transparent;color:var(--ink)}
+.local-intake :is(button,input,a):focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.local-intake-result{background:var(--paper);padding:24px;margin-top:24px;border-top:3px solid var(--olive)}
+.local-intake-result dt{font-size:14px;color:var(--muted);margin:12px 0 4px}
+.local-intake-result dd{margin:0 0 10px;overflow-wrap:anywhere}
+.local-intake-result h3:focus{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:650px){.local-intake-fields{grid-template-columns:1fr}.local-intake-result{padding:18px}}
